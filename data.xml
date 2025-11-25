@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<book xmlns:f="https://namespace.com" xmlns:b="https://namespaceback.com">
+    <author>
+        <f:name>zeeshan</f:name>
+        <f:price>$200</f:price>
+        <f:title>front-end guides</f:title>
+    </author>
+
+    <author>
+        <b:name>Saboor</b:name>
+        <b:price>$470</b:price>
+        <b:title>Back-end guides</b:title>
+    </author>
+</book>
+
